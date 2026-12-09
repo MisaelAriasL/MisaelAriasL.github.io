@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misael Arias · Portafolio</title>
+<meta name="description" content="Portafolio de Juan Misael Arias Luna, Ingeniero de Sistemas y desarrollador de software (Laravel, PHP, MySQL) en La Paz, Bolivia.">
+<style>
+  :root {
+    --verde: #25332B; --verde-claro: #3d5446; --fondo: #f4f5f2; --tarjeta: #ffffff;
+    --texto: #1d2420; --suave: #5b6660; --borde: #dfe3dd; --acento: #2f7d57;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --fondo: #121614; --tarjeta: #1b211e; --texto: #e8ece9; --suave: #a7b1ab; --borde: #2c3530; --acento: #5cc191; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--fondo); color: var(--texto); line-height: 1.6; }
+  a { color: var(--acento); }
+  header { background: var(--verde); color: #fff; padding: 64px 16px 56px; }
+  .contenedor { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+  header h1 { margin: 0 0 6px; font-size: clamp(30px, 5vw, 46px); letter-spacing: .5px; }
+  header .rol { font-size: clamp(17px, 2.4vw, 21px); opacity: .9; margin: 0 0 18px; }
+  header p.intro { max-width: 720px; opacity: .92; margin: 0 0 24px; }
+  .botones { display: flex; flex-wrap: wrap; gap: 10px; }
+  .boton { display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; border: 1px solid rgba(255,255,255,.5); color: #fff; }
+  .boton.lleno { background: #fff; color: var(--verde); border-color: #fff; }
+  main { padding: 48px 0 24px; }
+  h2 { font-size: 24px; margin: 0 0 20px; color: var(--texto); }
+  .tecnologias { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 44px; padding: 0; list-style: none; }
+  .tecnologias li { background: var(--tarjeta); border: 1px solid var(--borde); padding: 6px 12px; border-radius: 999px; font-size: 14px; }
+  .proyecto { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px; overflow: hidden; margin-bottom: 28px; display: grid; grid-template-columns: 1.1fr 1fr; }
+  .proyecto .fotos { background: #0e1210; display: grid; gap: 2px; }
+  .proyecto .fotos img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 180px; }
+  .proyecto .texto { padding: 24px 26px; }
+  .proyecto h3 { margin: 0 0 4px; font-size: 21px; }
+  .etiqueta { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: var(--acento); margin-bottom: 10px; }
+  .proyecto .stack { color: var(--suave); font-size: 14px; margin: 0 0 12px; }
+  .proyecto ul { padding-left: 18px; margin: 0 0 16px; }
+  .proyecto li { margin-bottom: 4px; }
+  .enlaces { display: flex; flex-wrap: wrap; gap: 10px; }
+  .enlaces a { font-weight: 600; text-decoration: none; border: 1px solid var(--borde); padding: 7px 14px; border-radius: 8px; }
+  .enlaces a.principal { background: var(--verde); color: #fff; border-color: var(--verde); }
+  footer { text-align: center; color: var(--suave); font-size: 14px; padding: 24px 16px 40px; }
+  @media (max-width: 760px) { .proyecto { grid-template-columns: 1fr; } header { padding: 44px 0 40px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="contenedor">
+    <h1>Juan Misael Arias Luna</h1>
+    <p class="rol">Ingeniero de Sistemas · Desarrollador de Software (Laravel / PHP / MySQL)</p>
+    <p class="intro">Desarrollo sistemas de gestión a medida para empresas reales: inventarios, ventas, créditos, almacenes y caja, con varias sucursales. Además hago catálogos web con panel de administración. La Paz, Bolivia.</p>
+    <div class="botones">
+      <a class="boton lleno" href="mailto:misaelarias2427@gmail.com">Escríbeme</a>
+      <a class="boton" href="https://github.com/MisaelAriasL">Mi GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main class="contenedor">
+  <h2>Tecnologías que uso</h2>
+  <ul class="tecnologias">
+    <li>PHP 8</li><li>Laravel 12</li><li>MySQL / MariaDB</li><li>Eloquent</li><li>Blade</li><li>JavaScript</li>
+    <li>Alpine.js</li><li>Tailwind CSS</li><li>Bootstrap</li><li>HTML5 y CSS3</li><li>Three.js</li><li>Python</li>
+    <li>Git y GitHub</li><li>Apache / XAMPP</li><li>Excel y PDF (Laravel Excel, DomPDF)</li><li>Desarrollo asistido con IA</li>
+  </ul>
+
+  <h2>Proyectos</h2>
+
+  <article class="proyecto">
+    <div class="fotos" style="background:var(--verde)">
+      <div style="padding:28px;color:#fff;display:flex;flex-direction:column;justify-content:center;min-height:220px">
+        <div style="font-size:13px;letter-spacing:1px;opacity:.8;text-transform:uppercase">Trabajo para cliente · en producción</div>
+        <div style="font-size:28px;font-weight:700;margin:6px 0">CIMAC Electrodomésticos</div>
+        <div style="opacity:.9">Sistema de inventarios y ventas usado a diario en todas sus sucursales.</div>
+      </div>
+    </div>
+    <div class="texto">
+      <span class="etiqueta">2025 – 2026 · cliente real</span>
+      <h3>Sistema de gestión CIMAC</h3>
+      <p class="stack">Laravel 12 · PHP · MySQL · Bootstrap · Laravel Excel · DomPDF</p>
+      <ul>
+        <li>Ventas, caja rápida, devoluciones y comprobantes.</li>
+        <li>Ventas a crédito para clientes frecuentes y mayoristas, con pagos por día o por mes.</li>
+        <li>Inventario por sucursal, carga masiva y precios desde Excel.</li>
+        <li>Almacén que envía mercadería a otros departamentos de Bolivia.</li>
+        <li>Arqueo de caja, reportes en Excel/PDF, usuarios y permisos por módulo.</li>
+      </ul>
+      <div class="enlaces">
+        <a class="principal" href="https://cimac-electrodomesticos.com">Ver el sitio</a>
+      </div>
+      <p class="stack" style="margin-top:12px">El código es privado porque pertenece al cliente.</p>
+    </div>
+  </article>
+
+  <article class="proyecto">
+    <div class="fotos"><img src="img/telas-2.jpg" alt="Lista de ventas del día con deudas y pagos en Telas Arias" loading="lazy"></div>
+    <div class="texto">
+      <span class="etiqueta">Sistema Laravel</span>
+      <h3>Telas Arias</h3>
+      <p class="stack">Laravel 12 · PHP 8.4 · MySQL · Alpine.js · Tailwind CSS · PHPUnit</p>
+      <ul>
+        <li>Para tiendas que venden tela por metro: cada rollo con su historial de movimientos.</li>
+        <li>Ventas con varias telas, pago en efectivo, QR o mixto, y fiados con abonos.</li>
+        <li>Cierre del día con arqueo y reporte de ganancias por sucursal.</li>
+        <li>Transacciones, permisos por rol y pruebas automáticas.</li>
+      </ul>
+      <div class="enlaces">
+        <a class="principal" href="https://github.com/MisaelAriasL/telas-arias">Ver código y capturas</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="proyecto">
+    <div class="fotos"><img src="img/cimac-1.jpg" alt="Portada del catálogo CIMAC con la puerta que se abre" loading="lazy"><img src="img/cimac-2.jpg" alt="Vitrina de productos del catálogo CIMAC" loading="lazy"></div>
+    <div class="texto">
+      <span class="etiqueta">Catálogo web · en vivo</span>
+      <h3>Catálogo digital CIMAC</h3>
+      <p class="stack">HTML · CSS · JavaScript</p>
+      <ul>
+        <li>Portada animada: una puerta que se abre al bajar y muestra una cocina.</li>
+        <li>61 productos con filtros, buscador y producto estrella.</li>
+        <li>Consulta por WhatsApp con mensaje ya armado.</li>
+      </ul>
+      <div class="enlaces">
+        <a class="principal" href="https://misaelariasl.github.io/catalogo-cimac/">Verlo funcionando</a>
+        <a href="https://github.com/MisaelAriasL/catalogo-cimac">Código</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="proyecto">
+    <div class="fotos"><img src="img/ropa-1.jpg" alt="Portada del catálogo de ropa con un modelo" loading="lazy"><img src="img/ropa-2.jpg" alt="Giro 360 grados de una prenda en el panel" loading="lazy"></div>
+    <div class="texto">
+      <span class="etiqueta">Sistema Laravel</span>
+      <h3>Catálogo de ropa 360° con panel</h3>
+      <p class="stack">Laravel 12 · MySQL · Tailwind CSS · Alpine.js · Python</p>
+      <ul>
+        <li>Cada prenda se ve en un modelo que gira 360°.</li>
+        <li>Panel donde la tienda carga sus prendas; el servidor quita el fondo y arma el giro solo.</li>
+        <li>Plantilla para varias tiendas, con roles y límite de intentos de ingreso.</li>
+      </ul>
+      <div class="enlaces">
+        <a class="principal" href="https://github.com/MisaelAriasL/catalogo-ropa-360">Ver código y capturas</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer>Juan Misael Arias Luna · La Paz, Bolivia · <a href="https://github.com/MisaelAriasL">github.com/MisaelAriasL</a></footer>
+</body>
+</html>
